@@ -19,7 +19,7 @@ about:
 
 As a passionate entrepreneur, I'm embarking on a mission to empower Small to Medium-sized Enterprises (SMEs) to harness the power of Digital Transformation. I believe that every business deserves access to cutting-edge resources, and I'm committed to helping SMEs overcome the common barriers that hinder their growth.
 
-In addition, I'm a **Quantitative Economist** enthusiastic of exploring casual problems with scientific rigors; **Data Scientist** supporting a data-driven decision making system in business and research operation; **R/Shiny Developer** writing interactive web apps focused on data-centered business and research projects.
+In addition, I'm a **Quantitative Economist** enthusiastic of exploring casual problems with scientific rigors; **Data Scientist** supporting data-driven approaches in business and research operation; **R/Shiny Developer** writing interactive web apps focused on data-centered business and research projects.
 
 <!-- ::: {class="shiny-example"} -->
 <!-- Please visit [here](http://work.henrykye.com/shiny/SkeletonMuscleAge){.external target="_blank"} for my sample Shiny work, created to support research scientists to be more interactive on their research output with outside worlds through a Shiny app. -->
@@ -70,4 +70,18 @@ In addition, I'm a **Quantitative Economist** enthusiastic of exploring casual p
 **MA in Economics** | Soongsil University, Seoul, South Korea | Mar. 2013 -- Aug. 2015
 
 **BA in Economics** | Soongsil University, Seoul, South Korea |  Mar. 2007 -- Feb. 2013
+
+---
+
+## Research Projects
+
+*NYSE Floor Shutdown and Market Quality into the Close*, April 2022 (with [Bruce Mizrach](https://econweb.rutgers.edu/mizrach){target=_"blank"}) [[PDF](https://henrykye.com/static/pdf/HKye_nyse_floor_closure.pdf){target=_"blank"}]
+
+*Machine Learning from Randomized Experiments: The Case of the Tick Size Piot Program*, Oct. 2020 [[PDF](https://henrykye.com/static/pdf/HKye_tick_size.pdf){target=_"blank"}]
+
+
+*The Off Exchange Routing Decision*, Aug. 2019 (with [Bruce Mizrach](https://econweb.rutgers.edu/mizrach){target=_"blank"}) [[Link](https://ssrn.com/abstract=3440911){target=_"blank"}]
+
+
+
 

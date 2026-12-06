@@ -1,12 +1,16 @@
 :root {
-  --bg: #FAF9F6;
-  --bg-subtle: #F2F0EB;
+  --bg: #F7F4EE;
+  --bg-subtle: #F3EFE6;
   --ink: #1C2127;
-  --ink-muted: #5B6470;
-  --border: #E6E3DC;
-  --accent: #244163;
-  --accent-hover: #172C45;
-  --underline: rgba(36, 65, 99, 0.28);
+  --ink-muted: #5C6570;
+  --border: #E4DDD2;
+  --accent: #1A6F86;
+  --accent-hover: #14566A;
+  --underline: rgba(26, 111, 134, 0.35);
+  --wash: #D7EAF0;
+  --wash-edge: #BFD8E2;
+  --gold: #C4893A;
+  --date: #3D7A8C;
 
   --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
   --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -76,8 +80,11 @@ a:focus-visible {
   display: flex;
   align-items: center;
   gap: 1.75rem;
-  padding-bottom: 2.5rem;
-  border-bottom: 1px solid var(--border);
+  padding: 1.35rem 1.45rem 1.4rem 1.55rem;
+  background-color: var(--wash);
+  border: 1px solid var(--wash-edge);
+  border-radius: 16px;
+  box-shadow: inset 3px 0 0 var(--accent);
 }
 
 .portrait-frame {
@@ -109,6 +116,16 @@ a:focus-visible {
   color: var(--ink);
 }
 
+.name::after {
+  content: "";
+  display: block;
+  width: 2.4rem;
+  height: 3px;
+  margin-top: 0.55rem;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--accent) 0 58%, var(--gold) 58% 100%);
+}
+
 .role {
   margin: 0.4rem 0 0;
   font-size: 0.96875rem;
@@ -131,23 +148,23 @@ a:focus-visible {
   font-size: 0.84375rem;
   font-weight: 500;
   line-height: 1.2;
-  color: var(--ink);
+  color: var(--accent-hover);
   text-decoration: none;
-  border: 1px solid var(--border);
+  border: 1px solid #A9CED8;
   border-radius: var(--radius-sm);
-  background-color: transparent;
+  background-color: #F4FBFC;
 }
 
 .pill-link:hover {
-  color: var(--accent);
-  border-color: #D4CFC5;
-  background-color: var(--bg-subtle);
+  color: var(--accent-hover);
+  border-color: var(--accent);
+  background-color: #FFFFFF;
 }
 
 .icon {
   width: 14px;
   height: 14px;
-  color: var(--ink-muted);
+  color: var(--accent);
   flex-shrink: 0;
   transition: color 160ms ease;
 }
@@ -158,10 +175,17 @@ a:focus-visible {
 
 /* Sections */
 .section {
-  margin-top: 3.5rem;
+  margin-top: 3.25rem;
+}
+
+main > .section:first-child {
+  margin-top: 2.75rem;
 }
 
 .section-label {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
   margin: 0 0 1.25rem;
   font-family: var(--font-sans);
   font-size: 0.75rem;
@@ -169,7 +193,16 @@ a:focus-visible {
   line-height: 1.4;
   letter-spacing: 0.09em;
   text-transform: uppercase;
-  color: var(--ink-muted);
+  color: var(--accent);
+}
+
+.section-label::before {
+  content: "";
+  width: 0.85rem;
+  height: 2px;
+  border-radius: 1px;
+  background-color: var(--gold);
+  flex: 0 0 auto;
 }
 
 /* About Prose & Contact */
@@ -189,8 +222,8 @@ a:focus-visible {
 }
 
 .prose strong {
-  font-weight: 500;
-  color: var(--ink);
+  font-weight: 600;
+  color: var(--accent-hover);
 }
 
 .contact-list {
@@ -209,8 +242,8 @@ a:focus-visible {
 }
 
 .contact-row dt {
-  color: var(--ink-muted);
-  font-weight: 400;
+  color: var(--date);
+  font-weight: 500;
 }
 
 .contact-row dd {
@@ -236,7 +269,7 @@ a:focus-visible {
 .timeline-date {
   font-size: 0.84375rem;
   line-height: 1.55;
-  color: var(--ink-muted);
+  color: var(--date);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
@@ -276,7 +309,7 @@ a:focus-visible {
 .footer {
   margin-top: 4rem;
   padding-top: 1.5rem;
-  border-top: 1px solid var(--border);
+  border-top: 1px solid var(--wash-edge);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -314,8 +347,8 @@ a:focus-visible {
   .identity {
     flex-direction: column;
     align-items: flex-start;
-    gap: 1.25rem;
-    padding-bottom: 2rem;
+    gap: 1.15rem;
+    padding: 1.15rem 1.1rem 1.2rem 1.2rem;
   }
 
   .portrait {

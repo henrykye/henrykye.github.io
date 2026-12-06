@@ -80,11 +80,12 @@ a:focus-visible {
   display: flex;
   align-items: center;
   gap: 1.75rem;
-  padding: 1.35rem 1.45rem 1.4rem 1.55rem;
-  background-color: var(--wash);
-  border: 1px solid var(--wash-edge);
-  border-radius: 16px;
-  box-shadow: inset 3px 0 0 var(--accent);
+  padding: 0 0 2.25rem;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  border-radius: 0;
+  box-shadow: none;
 }
 
 .portrait-frame {
@@ -116,16 +117,6 @@ a:focus-visible {
   color: var(--ink);
 }
 
-.name::after {
-  content: "";
-  display: block;
-  width: 2.4rem;
-  height: 3px;
-  margin-top: 0.55rem;
-  border-radius: 2px;
-  background: linear-gradient(90deg, var(--accent) 0 58%, var(--gold) 58% 100%);
-}
-
 .role {
   margin: 0.4rem 0 0;
   font-size: 0.96875rem;
@@ -148,23 +139,23 @@ a:focus-visible {
   font-size: 0.84375rem;
   font-weight: 500;
   line-height: 1.2;
-  color: var(--accent-hover);
+  color: var(--ink);
   text-decoration: none;
-  border: 1px solid #A9CED8;
+  border: 1px solid var(--border);
   border-radius: var(--radius-sm);
-  background-color: #F4FBFC;
+  background-color: transparent;
 }
 
 .pill-link:hover {
-  color: var(--accent-hover);
-  border-color: var(--accent);
-  background-color: #FFFFFF;
+  color: var(--accent);
+  border-color: #D4CFC5;
+  background-color: var(--bg-subtle);
 }
 
 .icon {
   width: 14px;
   height: 14px;
-  color: var(--accent);
+  color: var(--ink-muted);
   flex-shrink: 0;
   transition: color 160ms ease;
 }
@@ -348,7 +339,7 @@ main > .section:first-child {
     flex-direction: column;
     align-items: flex-start;
     gap: 1.15rem;
-    padding: 1.15rem 1.1rem 1.2rem 1.2rem;
+    padding: 0 0 1.75rem;
   }
 
   .portrait {

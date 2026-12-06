@@ -8,14 +8,14 @@ Guidelines for maintaining Henry Kye's personal website (`henrykye.github.io` / 
 - Do not reintroduce Quarto, Bootstrap, or jQuery.
 
 ## Design Aesthetic
-- Maintain a simple, calm, warm-paper editorial design (`#FAF9F6` ground, `#1C2127` ink).
-- Keep the top header plain and unboxed directly on the page background.
-- Use restrained color accents: subtle teal for links and dates, and small gold section ticks.
+- Maintain a simple, calm editorial design on a warm off-white canvas (`#f8f9f5` ground, `#202720` heading ink, `#404943` body text, `#d5dcd4` hairline rules) with one muted green accent (`#315c4b`).
+- Use `Pretendard Variable` (with system sans-serif fallbacks) throughout: `600`-weight headings, `17px` body copy, and a fluid display `<h1>`.
+- Keep the intro text-only (no portrait or boxed header) inside an `848px` (`53rem`) container, with a `192px` (`12rem`) left section-heading column that stacks at `640px` (`40rem`) and below.
 
 ## Assets & Links
-- Optimize images before committing (compressed WebP with a JPEG fallback).
-- Preserve `docs/CNAME`, `docs/.nojekyll`, and existing PDF paths under `docs/static/pdf/`.
-- Visually check both desktop and mobile layouts after UI changes.
+- Preserve `docs/CNAME`, `docs/.nojekyll`, `docs/sitemap.xml`, and the research PDF paths under `docs/static/pdf/` (`HKye_nyse_floor_closure.pdf`, `HKye_tick_size.pdf`).
+- Do not publish or link a CV (`docs/static/pdf/cv.pdf`), and keep public contact limited to the DanteVision email and LinkedIn.
+- Optimize any future images before committing, and visually check both desktop and mobile layouts after UI changes.
 
 ## Copy
 - Improve and polish wording naturally for clarity unless Henry provides exact wording to use verbatim.

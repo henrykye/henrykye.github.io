@@ -54,25 +54,8 @@ h2 {
 }
 
 .site-header {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem 1.5rem;
-  padding-block: 0.85rem;
+  padding-block: 1rem;
   border-bottom: 1px solid var(--rule);
-}
-
-.brand {
-  color: var(--ink);
-  font-size: 0.9375rem;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  text-decoration: none;
-}
-
-.brand:hover {
-  color: var(--accent);
 }
 
 .site-header nav {
@@ -89,14 +72,13 @@ h2 {
   min-height: 2.75rem;
 }
 
-.site-header nav a {
+.site-header a {
   color: var(--muted);
   font-size: 0.875rem;
   text-decoration: none;
 }
 
-.site-header nav a:hover {
-  color: var(--accent);
+.site-header a:hover {
   text-decoration: underline;
 }
 
@@ -114,7 +96,7 @@ h2 {
 }
 
 .hero {
-  padding-block: clamp(3.25rem, 7.5vw, 5.75rem) clamp(2.75rem, 6.5vw, 4.75rem);
+  padding-block: clamp(3.5rem, 8vw, 6.25rem) clamp(3rem, 7vw, 5.25rem);
 }
 
 h1,
@@ -137,19 +119,10 @@ h1 {
 }
 
 .intro {
-  max-width: 34rem;
+  max-width: 33rem;
   margin-top: 1.125rem;
   font-size: clamp(1.0625rem, 2vw, 1.25rem);
   line-height: 1.65;
-}
-
-.hero::after {
-  content: "";
-  display: block;
-  width: 3.25rem;
-  height: 2px;
-  margin-top: 1.75rem;
-  background: var(--accent);
 }
 
 .section {
@@ -272,12 +245,11 @@ h2 {
   }
 
   .site-header {
-    padding-block: 0.45rem 0.35rem;
+    padding-block: 0.5rem;
   }
 
   .site-header nav {
     justify-content: flex-start;
-    width: 100%;
   }
 
   .section {
